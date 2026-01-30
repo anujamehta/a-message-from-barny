@@ -1,0 +1,31 @@
+body {
+  background: #111;
+  color: white;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#story-container {
+  text-align: center;
+}
+
+#story-image {
+  max-width: 90vw;
+  max-height: 70vh;
+  display: block;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+#choice-buttons,
+#restart-btn {
+  display: none;
+}
